@@ -1,0 +1,14 @@
+{
+  "manifest" : {
+    "arch" : "aarch64",
+    "notes" : "系统更新接口首次联网测试：自动下载、校验、执行并重启UI。",
+    "schema" : 1,
+    "sequence" : 1,
+    "sha256" : "1b4ed84f2a5c682f7d09616ecee6fffe325338290c16407905d0e6ef93b32d29",
+    "size" : 4606833,
+    "target" : "r36s-switch-ui",
+    "url" : "https://917873371-prog.github.io/r36s-gpk-store/system/update-1.tar.gz",
+    "version" : "2026.11.29.1"
+  },
+  "signature" : "W69OF8th7y8D4xDB6xzXyD0CweoDcB9n/TB3Ry5BwolLR5PKNl09nuj9y8YE8ee5Jgh7vpv3xzMFhnu25+iNCw=="
+}
