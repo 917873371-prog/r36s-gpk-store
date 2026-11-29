@@ -1,14 +1,14 @@
 {
   "manifest" : {
     "arch" : "aarch64",
-    "notes" : "系统更新接口首次联网测试：自动下载、校验、执行并重启UI。",
+    "notes" : "修复系统更新时的黑屏：后台启动更新任务，页面及时显示状态。",
     "schema" : 1,
-    "sequence" : 1,
-    "sha256" : "1b4ed84f2a5c682f7d09616ecee6fffe325338290c16407905d0e6ef93b32d29",
-    "size" : 4606833,
+    "sequence" : 2,
+    "sha256" : "0f50451d0aa2744e8ee1783dc6d3c25198644c696dab133448a4d37fe4f129e4",
+    "size" : 657,
     "target" : "r36s-switch-ui",
-    "url" : "https://917873371-prog.github.io/r36s-gpk-store/system/update-1.tar.gz",
-    "version" : "2026.11.29.1"
+    "url" : "https://917873371-prog.github.io/r36s-gpk-store/system/update-2.tar.gz",
+    "version" : "2026.11.29.2"
   },
-  "signature" : "W69OF8th7y8D4xDB6xzXyD0CweoDcB9n/TB3Ry5BwolLR5PKNl09nuj9y8YE8ee5Jgh7vpv3xzMFhnu25+iNCw=="
+  "signature" : "vCMa0cqH+P3i4YmpfyjkJVFccIaFcABwX+OVwd367knolg+aQGrUYOyvgFw9mZcxomhOvFkmXAaZxGDAKz57Bw=="
 }
