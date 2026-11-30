@@ -1,0 +1,16 @@
+{
+  "manifest" : {
+    "arch" : "aarch64",
+    "from_sequence" : 2,
+    "notes" : "更新器升级：支持按顺序补齐历史补丁、失败停止和安全重试。测试通道。",
+    "retry_safe" : true,
+    "schema" : 1,
+    "sequence" : 3,
+    "sha256" : "94131246c94a489bc9e8e8fcc5197c55bf99b934b0053328c8793ba182cf05ae",
+    "size" : 4393283,
+    "target" : "r36s-switch-ui",
+    "url" : "https://917873371-prog.github.io/r36s-gpk-store/system-test/update-3.tar.gz",
+    "version" : "2026.11.30.A"
+  },
+  "signature" : "rQBvI2ARKeo7HMmx4dEzcwlwdpTOJ5Imnk5Th86JtFeNkDWUgjKsi/b7kkUMuZFAn196eC2PQhNCnlMkM0tyBQ=="
+}
