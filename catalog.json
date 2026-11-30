@@ -1,5 +1,5 @@
 {
-  "catalog_version" : 147,
+  "catalog_version" : 148,
   "games" : [
     {
       "id" : "test001",
@@ -939,6 +939,13 @@
       "id" : "game-1796057253",
       "name" : "bilibili",
       "share_url" : "https://pan.baidu.com/s/1GwTDnvp4Lw4wCxuL487Y7Q?pwd=1234",
+      "status" : "published"
+    },
+    {
+      "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/game-1796062307-e51fa443a9f80e38.png",
+      "id" : "game-1796062307",
+      "name" : "影视中心",
+      "share_url" : "https://pan.baidu.com/s/1GoGMkqe9_LUqshBkvXiGqQ?pwd=1234",
       "status" : "published"
     }
   ],
