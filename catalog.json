@@ -1,5 +1,5 @@
 {
-  "catalog_version" : 143,
+  "catalog_version" : 144,
   "games" : [
     {
       "id" : "test001",
@@ -918,6 +918,13 @@
       "id" : "game-1796026651",
       "name" : "火炬之光",
       "share_url" : "https://pan.baidu.com/s/1y86AC4vNX1T_J1FK2H3h5A?pwd=1234",
+      "status" : "published"
+    },
+    {
+      "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/game-1796026726-d4368040ed07d30f.png",
+      "id" : "game-1796026726",
+      "name" : "活死人之地",
+      "share_url" : "https://pan.baidu.com/s/1q7IzRSXgz4QSINO1d1KhgA?pwd=1234",
       "status" : "published"
     }
   ],
