@@ -3,12 +3,24 @@
     "arch" : "aarch64",
     "bootstrap_sequence" : 3,
     "channel" : "test",
-    "latest_sequence" : 3,
+    "latest_sequence" : 4,
     "releases" : [
-
+      {
+        "arch" : "aarch64",
+        "from_sequence" : 3,
+        "notes" : "新游戏商店合并更新：迁移依赖和账号记录、移除旧商店入口。测试通道。",
+        "retry_safe" : true,
+        "schema" : 1,
+        "sequence" : 4,
+        "sha256" : "556600a5dc6082d4ae4f2810d5da6eb412251e7f24d677979b579fef3adbe224",
+        "size" : 11032677,
+        "target" : "r36s-switch-ui",
+        "url" : "https://917873371-prog.github.io/r36s-gpk-store/system-test/update-4.tar.gz",
+        "version" : "2026.11.30.B"
+      }
     ],
     "schema" : 2,
     "target" : "r36s-switch-ui"
   },
-  "signature" : "p/S6JWiu9wGJMHBOTqymXk8lTo9JGOJDdF9o+9+IwgPeP6uogyj5e/MkIL8DFsqp5JfUEMWJaOzQPFndOgRmDQ=="
+  "signature" : "e+krXRe9sk7SG0MhOp2VEppRyhg/TP+vDSiETi7aP15nIFNkiolYESoAIkixm/Bq2vjtAw/hOJnKqsl7TNlIBQ=="
 }
