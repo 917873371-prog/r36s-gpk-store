@@ -3,7 +3,7 @@
     "arch" : "aarch64",
     "bootstrap_sequence" : 3,
     "channel" : "test",
-    "latest_sequence" : 4,
+    "latest_sequence" : 5,
     "releases" : [
       {
         "arch" : "aarch64",
@@ -17,10 +17,23 @@
         "target" : "r36s-switch-ui",
         "url" : "https://917873371-prog.github.io/r36s-gpk-store/system-test/update-4.tar.gz",
         "version" : "2026.11.30.B"
+      },
+      {
+        "arch" : "aarch64",
+        "from_sequence" : 4,
+        "notes" : "顺序更新验证标记：确认掌机在游戏商店更新完成后继续安装后续版本。测试通道。",
+        "retry_safe" : true,
+        "schema" : 1,
+        "sequence" : 5,
+        "sha256" : "d70e1fad735b918ebc27e332583917be2df83062e95d43a83f7f4e6835442477",
+        "size" : 224,
+        "target" : "r36s-switch-ui",
+        "url" : "https://917873371-prog.github.io/r36s-gpk-store/system-test/update-5.tar.gz",
+        "version" : "2026.11.30.C"
       }
     ],
     "schema" : 2,
     "target" : "r36s-switch-ui"
   },
-  "signature" : "e+krXRe9sk7SG0MhOp2VEppRyhg/TP+vDSiETi7aP15nIFNkiolYESoAIkixm/Bq2vjtAw/hOJnKqsl7TNlIBQ=="
+  "signature" : "v2XlQWTnXNKgzNr3S9HKTkXg4U1eBc99tAlgazewbhVPb4tU4ipBQkZ5laaNnn7KE0VTcmGGJHEaXPHCyN1lBQ=="
 }
