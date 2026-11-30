@@ -1,5 +1,5 @@
 {
-  "catalog_version" : 141,
+  "catalog_version" : 142,
   "games" : [
     {
       "id" : "test001",
@@ -905,8 +905,15 @@
       "name" : "元气骑士",
       "share_url" : "https://pan.baidu.com/s/1myZsPGAeq2dRPgPHT4MAWQ?pwd=1234",
       "status" : "published"
+    },
+    {
+      "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/game-1796025481-54448ea023d12276.png",
+      "id" : "game-1796025481",
+      "name" : "旺达与巨像",
+      "share_url" : "https://pan.baidu.com/s/1bA_iKba2ubChq5-N7CnHTw?pwd=1234",
+      "status" : "published"
     }
   ],
   "schema_version" : 1,
-  "updated_at" : "2026-11-27"
+  "updated_at" : "2026-11-30"
 }
