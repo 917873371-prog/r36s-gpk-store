@@ -1,14 +1,16 @@
 {
   "manifest" : {
     "arch" : "aarch64",
-    "notes" : "修复系统更新时的黑屏：后台启动更新任务，页面及时显示状态。",
+    "from_sequence" : 2,
+    "notes" : "升级系统更新器，支持按顺序补齐历史补丁、失败停止及安全重试。",
+    "retry_safe" : true,
     "schema" : 1,
-    "sequence" : 2,
-    "sha256" : "0f50451d0aa2744e8ee1783dc6d3c25198644c696dab133448a4d37fe4f129e4",
-    "size" : 657,
+    "sequence" : 3,
+    "sha256" : "0b789156afe0d2992baf9a84faf6f2bc22297b86da4b35edb0bd9e4ec44db7be",
+    "size" : 4393283,
     "target" : "r36s-switch-ui",
-    "url" : "https://917873371-prog.github.io/r36s-gpk-store/system/update-2.tar.gz",
-    "version" : "2026.11.29.2"
+    "url" : "https://917873371-prog.github.io/r36s-gpk-store/system/update-3.tar.gz",
+    "version" : "2026.11.30.A"
   },
-  "signature" : "vCMa0cqH+P3i4YmpfyjkJVFccIaFcABwX+OVwd367knolg+aQGrUYOyvgFw9mZcxomhOvFkmXAaZxGDAKz57Bw=="
+  "signature" : "dR92PiN4jkF5qe2AUL1UJd36M5MTwVTecr6urcIl1R/YX2GKCT9S4DA6EAmp1qB58L5k5N4EkpL17AZzXu8rCg=="
 }
