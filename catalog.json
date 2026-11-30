@@ -1,5 +1,5 @@
 {
-  "catalog_version" : 144,
+  "catalog_version" : 145,
   "games" : [
     {
       "id" : "test001",
@@ -925,6 +925,13 @@
       "id" : "game-1796026726",
       "name" : "活死人之地",
       "share_url" : "https://pan.baidu.com/s/1q7IzRSXgz4QSINO1d1KhgA?pwd=1234",
+      "status" : "published"
+    },
+    {
+      "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/game-1796031730-033bd884df38d1d5.png",
+      "id" : "game-1796031730",
+      "name" : "祖玛",
+      "share_url" : "https://pan.baidu.com/s/10T22D_t9h_pjatO48DIEeQ?pwd=1234",
       "status" : "published"
     }
   ],
