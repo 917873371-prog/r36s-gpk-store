@@ -1,5 +1,5 @@
 {
-  "catalog_version" : 142,
+  "catalog_version" : 143,
   "games" : [
     {
       "id" : "test001",
@@ -911,6 +911,13 @@
       "id" : "game-1796025481",
       "name" : "旺达与巨像",
       "share_url" : "https://pan.baidu.com/s/1bA_iKba2ubChq5-N7CnHTw?pwd=1234",
+      "status" : "published"
+    },
+    {
+      "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/game-1796026651-5cca95b688d99d56.png",
+      "id" : "game-1796026651",
+      "name" : "火炬之光",
+      "share_url" : "https://pan.baidu.com/s/1y86AC4vNX1T_J1FK2H3h5A?pwd=1234",
       "status" : "published"
     }
   ],
