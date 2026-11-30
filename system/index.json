@@ -3,12 +3,24 @@
     "arch" : "aarch64",
     "bootstrap_sequence" : 3,
     "channel" : "stable",
-    "latest_sequence" : 3,
+    "latest_sequence" : 4,
     "releases" : [
-
+      {
+        "arch" : "aarch64",
+        "from_sequence" : 3,
+        "notes" : "更新新商店，迁移安装与删除组件，移除旧入口，接入正式游戏表并修复目录权限。",
+        "retry_safe" : true,
+        "schema" : 1,
+        "sequence" : 4,
+        "sha256" : "0903d9e24b36f551d7925f6be614a77315e8a7088aa6e97ad673457d63f6d49a",
+        "size" : 11060983,
+        "target" : "r36s-switch-ui",
+        "url" : "https://917873371-prog.github.io/r36s-gpk-store/system/update-4.tar.gz",
+        "version" : "2026.11.30.B"
+      }
     ],
     "schema" : 2,
     "target" : "r36s-switch-ui"
   },
-  "signature" : "yUtA5u34KnoVhxXd8FmrMiJQgUddJwDUfcYVPIHFiu5oWQyHDKpyeA1oVPCdTjJwaE3QMcFOh9HqB1baDi4FCg=="
+  "signature" : "QR82vvDQuATWIEkDAMjcuhMQuZ4s8DkvzzBEncStiLPVpRHbcMQDcgsVQiqisa49aO8O0UilusXpL66EoZFIDw=="
 }
