@@ -1,0 +1,14 @@
+{
+  "manifest" : {
+    "arch" : "aarch64",
+    "bootstrap_sequence" : 3,
+    "channel" : "stable",
+    "latest_sequence" : 3,
+    "releases" : [
+
+    ],
+    "schema" : 2,
+    "target" : "r36s-switch-ui"
+  },
+  "signature" : "yUtA5u34KnoVhxXd8FmrMiJQgUddJwDUfcYVPIHFiu5oWQyHDKpyeA1oVPCdTjJwaE3QMcFOh9HqB1baDi4FCg=="
+}
