@@ -3,7 +3,7 @@
     "arch" : "aarch64",
     "bootstrap_sequence" : 3,
     "channel" : "test",
-    "latest_sequence" : 5,
+    "latest_sequence" : 6,
     "releases" : [
       {
         "arch" : "aarch64",
@@ -30,10 +30,23 @@
         "target" : "r36s-switch-ui",
         "url" : "https://917873371-prog.github.io/r36s-gpk-store/system-test/update-5.tar.gz",
         "version" : "2026.11.30.C"
+      },
+      {
+        "arch" : "aarch64",
+        "from_sequence" : 5,
+        "notes" : "修复商店目录权限，连接正式游戏表并移除内置测试列",
+        "retry_safe" : true,
+        "schema" : 1,
+        "sequence" : 6,
+        "sha256" : "3eb0a0165bf6c8ba506696afb53ed1108ca3e9ee5a935fe47f2cb90cb304b69b",
+        "size" : 28028,
+        "target" : "r36s-switch-ui",
+        "url" : "https://917873371-prog.github.io/r36s-gpk-store/system-test/update-6.tar.gz",
+        "version" : "2026.11.30.D"
       }
     ],
     "schema" : 2,
     "target" : "r36s-switch-ui"
   },
-  "signature" : "v2XlQWTnXNKgzNr3S9HKTkXg4U1eBc99tAlgazewbhVPb4tU4ipBQkZ5laaNnn7KE0VTcmGGJHEaXPHCyN1lBQ=="
+  "signature" : "NR1WDHyWPejdUOTCjF6JdZ0ODiWqRfzO78T1lRcVDY/RQiN7BMw6bs8a0zi83lP3/CHV3h68CSHI4QsLPcfcDw=="
 }
