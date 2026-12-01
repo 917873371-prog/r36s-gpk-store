@@ -3,7 +3,7 @@
     "arch" : "aarch64",
     "bootstrap_sequence" : 3,
     "channel" : "stable",
-    "latest_sequence" : 4,
+    "latest_sequence" : 5,
     "releases" : [
       {
         "arch" : "aarch64",
@@ -17,10 +17,23 @@
         "target" : "r36s-switch-ui",
         "url" : "https://917873371-prog.github.io/r36s-gpk-store/system/update-4.tar.gz",
         "version" : "2026.11.30.B"
+      },
+      {
+        "arch" : "aarch64",
+        "from_sequence" : 4,
+        "notes" : "修复主界面与设置菜单移动时的卡顿，调整设置左侧菜单文字，使其垂直居中。",
+        "retry_safe" : true,
+        "schema" : 1,
+        "sequence" : 5,
+        "sha256" : "defda76deb1e92cf9ed75ee278b43440f9f04b15c023d076298d6cc8817a3247",
+        "size" : 510939,
+        "target" : "r36s-switch-ui",
+        "url" : "https://917873371-prog.github.io/r36s-gpk-store/system/update-5.tar.gz",
+        "version" : "2026.12.1.A"
       }
     ],
     "schema" : 2,
     "target" : "r36s-switch-ui"
   },
-  "signature" : "QR82vvDQuATWIEkDAMjcuhMQuZ4s8DkvzzBEncStiLPVpRHbcMQDcgsVQiqisa49aO8O0UilusXpL66EoZFIDw=="
+  "signature" : "HR+cbKFUUF+X9czQyvXnexsiM+us64m0rRYN4BbHeDQLQkDuzoKaSYcPjD5zYavcBn9sOdtGSReLzAKkf6FEAQ=="
 }
