@@ -1,5 +1,5 @@
 {
-  "catalog_version" : 156,
+  "catalog_version" : 157,
   "games" : [
     {
       "id" : "test001",
@@ -935,7 +935,7 @@
       "status" : "published"
     },
     {
-      "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/game-1796200877-8d920896943b42da.png",
+      "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/game-1796200877-922ea4f4fb174ea0.jpg",
       "id" : "game-1796200877",
       "name" : "植物大战僵尸1G运存版",
       "share_url" : "https://pan.baidu.com/s/1vJbWgVJ8vURPckZ5SO1CHg?pwd=1234",
