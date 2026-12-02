@@ -1,5 +1,5 @@
 {
-  "catalog_version" : 157,
+  "catalog_version" : 158,
   "games" : [
     {
       "id" : "test001",
@@ -939,6 +939,13 @@
       "id" : "game-1796200877",
       "name" : "植物大战僵尸1G运存版",
       "share_url" : "https://pan.baidu.com/s/1vJbWgVJ8vURPckZ5SO1CHg?pwd=1234",
+      "status" : "published"
+    },
+    {
+      "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/game-1796200987-3ade8dcaee6b1dac.png",
+      "id" : "game-1796200987",
+      "name" : "影视中心中文输入法搜索",
+      "share_url" : "https://pan.baidu.com/s/1qRJgMIAgFz4KNkkb4I781w?pwd=1234",
       "status" : "published"
     }
   ],
