@@ -1,5 +1,5 @@
 {
-  "catalog_version" : 158,
+  "catalog_version" : 159,
   "games" : [
     {
       "id" : "test001",
@@ -946,6 +946,13 @@
       "id" : "game-1796200987",
       "name" : "影视中心中文输入法搜索",
       "share_url" : "https://pan.baidu.com/s/1qRJgMIAgFz4KNkkb4I781w?pwd=1234",
+      "status" : "published"
+    },
+    {
+      "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/game-1796201470-992fa0d9421c396f.png",
+      "id" : "game-1796201470",
+      "name" : "网易云音乐中文输入法搜索",
+      "share_url" : "https://pan.baidu.com/s/1yOQRV1cylJS9FD87yCkcqA?pwd=1234",
       "status" : "published"
     }
   ],
