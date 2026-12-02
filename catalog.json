@@ -1,5 +1,5 @@
 {
-  "catalog_version" : 154,
+  "catalog_version" : 155,
   "games" : [
     {
       "id" : "test001",
@@ -939,6 +939,13 @@
       "id" : "game-1796200806",
       "name" : "QQ音乐",
       "share_url" : "https://pan.baidu.com/s/180NPq74QP_jS3M-3Fw5yMw?pwd=1234",
+      "status" : "published"
+    },
+    {
+      "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/game-1796200877-8d920896943b42da.png",
+      "id" : "game-1796200877",
+      "name" : "植物大战僵尸1G运存版",
+      "share_url" : "https://pan.baidu.com/s/1vJbWgVJ8vURPckZ5SO1CHg?pwd=1234",
       "status" : "published"
     }
   ],
