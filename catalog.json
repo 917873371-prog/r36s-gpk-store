@@ -1,5 +1,5 @@
 {
-  "catalog_version" : 155,
+  "catalog_version" : 156,
   "games" : [
     {
       "id" : "test001",
@@ -925,13 +925,6 @@
       "id" : "game-1796031730",
       "name" : "祖玛",
       "share_url" : "https://pan.baidu.com/s/10T22D_t9h_pjatO48DIEeQ?pwd=1234",
-      "status" : "published"
-    },
-    {
-      "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/game-1796057253-088a61f3ed4f4fbd.jpg",
-      "id" : "game-1796057253",
-      "name" : "bilibili",
-      "share_url" : "https://pan.baidu.com/s/1GwTDnvp4Lw4wCxuL487Y7Q?pwd=1234",
       "status" : "published"
     },
     {
