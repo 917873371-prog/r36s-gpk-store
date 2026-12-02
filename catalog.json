@@ -1,5 +1,5 @@
 {
-  "catalog_version" : 153,
+  "catalog_version" : 154,
   "games" : [
     {
       "id" : "test001",
@@ -933,8 +933,15 @@
       "name" : "bilibili",
       "share_url" : "https://pan.baidu.com/s/1GwTDnvp4Lw4wCxuL487Y7Q?pwd=1234",
       "status" : "published"
+    },
+    {
+      "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/game-1796200806-c126f0730be813f8.png",
+      "id" : "game-1796200806",
+      "name" : "QQ音乐",
+      "share_url" : "https://pan.baidu.com/s/180NPq74QP_jS3M-3Fw5yMw?pwd=1234",
+      "status" : "published"
     }
   ],
   "schema_version" : 1,
-  "updated_at" : "2026-12-01"
+  "updated_at" : "2026-12-02"
 }
