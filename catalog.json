@@ -1,5 +1,5 @@
 {
-  "catalog_version" : 162,
+  "catalog_version" : 163,
   "games" : [
     {
       "id" : "test001",
@@ -960,6 +960,13 @@
       "id" : "game-1796201700",
       "name" : "浏览器",
       "share_url" : "https://pan.baidu.com/s/1AeFZhi0GitcYqOK2C4jMgw?pwd=1234",
+      "status" : "published"
+    },
+    {
+      "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/game-1796297409-992fa0d9421c396f.png",
+      "id" : "game-1796297409",
+      "name" : "网易云音乐中文输入",
+      "share_url" : "https://pan.baidu.com/s/1XUz72cGtQ-hVe1d8utXtjQ?pwd=1234",
       "status" : "published"
     }
   ],
