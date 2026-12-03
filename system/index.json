@@ -3,7 +3,7 @@
     "arch" : "aarch64",
     "bootstrap_sequence" : 3,
     "channel" : "stable",
-    "latest_sequence" : 5,
+    "latest_sequence" : 6,
     "releases" : [
       {
         "arch" : "aarch64",
@@ -30,10 +30,23 @@
         "target" : "r36s-switch-ui",
         "url" : "https://917873371-prog.github.io/r36s-gpk-store/system/update-5.tar.gz",
         "version" : "2026.12.1.A"
+      },
+      {
+        "arch" : "aarch64",
+        "from_sequence" : 5,
+        "notes" : "修复部分 RTL8188EU 板载 Wi-Fi 在下载或 SSH 文件传输等高负载下断网、只能关机恢复的问题。关闭驱动 IPS/LPS 省电，开机加载驱动时设置，网卡绑定后再次应用。R36H 实机连续五轮、累计 1.25 GiB 上传均完整接收且未断网。仅适配检测到的 0bda:8179 网卡及本系统现有驱动加载脚本；其他网卡自动跳过。无需手动修改 DTB。",
+        "retry_safe" : true,
+        "schema" : 1,
+        "sequence" : 6,
+        "sha256" : "107c038e23f2abaa74c6de32468a67c8c3557b4831565fda22b0e7d3a531b44b",
+        "size" : 3506,
+        "target" : "r36s-switch-ui",
+        "url" : "https://917873371-prog.github.io/r36s-gpk-store/system/update-6.tar.gz",
+        "version" : "2026.12.3.A"
       }
     ],
     "schema" : 2,
     "target" : "r36s-switch-ui"
   },
-  "signature" : "HR+cbKFUUF+X9czQyvXnexsiM+us64m0rRYN4BbHeDQLQkDuzoKaSYcPjD5zYavcBn9sOdtGSReLzAKkf6FEAQ=="
+  "signature" : "JBxYhlYF6+q+mwVPSXeYEMfLMVW7nJe5OJmNy+gpxVz38Lh3f7Jav+OvahVv4YBwWEv7NNeJbwWdS2qxWEDzDg=="
 }
