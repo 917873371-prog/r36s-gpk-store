@@ -1,5 +1,5 @@
 {
-  "catalog_version" : 161,
+  "catalog_version" : 162,
   "games" : [
     {
       "id" : "test001",
@@ -949,13 +949,6 @@
       "status" : "published"
     },
     {
-      "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/game-1796201470-992fa0d9421c396f.png",
-      "id" : "game-1796201470",
-      "name" : "网易云音乐中文输入法搜索",
-      "share_url" : "https://pan.baidu.com/s/1yOQRV1cylJS9FD87yCkcqA?pwd=1234",
-      "status" : "published"
-    },
-    {
       "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/game-1796201569-fe7d6a3fd7b6f4be.png",
       "id" : "game-1796201569",
       "name" : "哔哩哔哩支持中文输入法",
@@ -971,5 +964,5 @@
     }
   ],
   "schema_version" : 1,
-  "updated_at" : "2026-12-02"
+  "updated_at" : "2026-12-03"
 }
