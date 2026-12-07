@@ -1,5 +1,5 @@
 {
-  "catalog_version" : 165,
+  "catalog_version" : 166,
   "games" : [
     {
       "id" : "test001",
@@ -967,6 +967,13 @@
       "id" : "game-1796297409",
       "name" : "网易云音乐中文输入",
       "share_url" : "https://pan.baidu.com/s/1XUz72cGtQ-hVe1d8utXtjQ?pwd=1234",
+      "status" : "published"
+    },
+    {
+      "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/game-1796653495-04ff2cbbe6685dfe.png",
+      "id" : "game-1796653495",
+      "name" : "刀剑封魔录",
+      "share_url" : "https://pan.baidu.com/s/1rVKdd2LAyez1gaYi8DDmTw?pwd=1234",
       "status" : "published"
     }
   ],
