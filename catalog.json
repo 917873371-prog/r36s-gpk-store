@@ -1,5 +1,5 @@
 {
-  "catalog_version" : 164,
+  "catalog_version" : 165,
   "games" : [
     {
       "id" : "test001",
@@ -328,7 +328,7 @@
     {
       "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/game-1795099221-3c6bbe4b31c4eb87.png",
       "id" : "game-1795099221",
-      "name" : "聚爆Implosion",
+      "name" : "聚爆Implosion重制完美版",
       "share_url" : "https://pan.baidu.com/s/184l_Rm6IIjdzTpycwsCqfQ?pwd=1234",
       "status" : "published"
     },
