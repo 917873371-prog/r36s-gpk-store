@@ -3,7 +3,7 @@
     "arch" : "aarch64",
     "bootstrap_sequence" : 3,
     "channel" : "stable",
-    "latest_sequence" : 6,
+    "latest_sequence" : 7,
     "releases" : [
       {
         "arch" : "aarch64",
@@ -43,10 +43,23 @@
         "target" : "r36s-switch-ui",
         "url" : "https://917873371-prog.github.io/r36s-gpk-store/system/update-6.tar.gz",
         "version" : "2026.12.3.A"
+      },
+      {
+        "arch" : "aarch64",
+        "from_sequence" : 6,
+        "notes" : "switch ui 修复商店下载功能",
+        "retry_safe" : true,
+        "schema" : 1,
+        "sequence" : 7,
+        "sha256" : "b8e758fcdcc8ac0d09e496b827bf1e81953e4fc61a6d37ae05f0d30b2e5d46c9",
+        "size" : 2866,
+        "target" : "r36s-switch-ui",
+        "url" : "https://917873371-prog.github.io/r36s-gpk-store/system/update-7.tar.gz",
+        "version" : "2026.12.16.1"
       }
     ],
     "schema" : 2,
     "target" : "r36s-switch-ui"
   },
-  "signature" : "JBxYhlYF6+q+mwVPSXeYEMfLMVW7nJe5OJmNy+gpxVz38Lh3f7Jav+OvahVv4YBwWEv7NNeJbwWdS2qxWEDzDg=="
+  "signature" : "UgMVfOeUS0lhNYl/DvfIA7VwC62/ezZRok5RC4oaf+ZNVE2kaV8gptZ9eJytZxuX3wlUgoe5bOF1l4Ss9veaCg=="
 }
