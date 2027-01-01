@@ -1,5 +1,5 @@
 {
-  "catalog_version" : 170,
+  "catalog_version" : 171,
   "games" : [
     {
       "id" : "test001",
@@ -995,6 +995,13 @@
       "id" : "9C945A12-378C-4707-B286-13471B8B10CB",
       "name" : "鬼泣3特别版",
       "share_url" : "https://pan.baidu.com/s/1gWSrinSH6u9KHnqJ8SSAMg?pwd=dfk2",
+      "status" : "published"
+    },
+    {
+      "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/game-5b715b24e8-01158d8ce7cdd936.png",
+      "id" : "F0546AC2-5AC0-4491-819C-F67A54A3942F",
+      "name" : "热血传奇1.76R36S",
+      "share_url" : "https://pan.baidu.com/s/1Z4_0q4fJAiUrNTUXDcX25w?pwd=jurb",
       "status" : "published"
     }
   ],
