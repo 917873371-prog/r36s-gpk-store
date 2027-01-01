@@ -1,5 +1,5 @@
 {
-  "catalog_version" : 167,
+  "catalog_version" : 168,
   "games" : [
     {
       "id" : "test001",
@@ -975,8 +975,15 @@
       "name" : "刀剑封魔录",
       "share_url" : "https://pan.baidu.com/s/1rVKdd2LAyez1gaYi8DDmTw?pwd=1234",
       "status" : "published"
+    },
+    {
+      "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/A9FDAEAE-B4F9-4046-9E0C-7A3B9C6E55FE-227f788ecfa2332a.jpg",
+      "id" : "A9FDAEAE-B4F9-4046-9E0C-7A3B9C6E55FE",
+      "name" : "苹果大乱斗",
+      "share_url" : "https://pan.baidu.com/s/1YWozxBnHBiFkan8LagxRew?pwd=vaq8",
+      "status" : "published"
     }
   ],
   "schema_version" : 1,
-  "updated_at" : "2026-12-31"
+  "updated_at" : "2027-01-01"
 }
