@@ -1,5 +1,5 @@
 {
-  "catalog_version" : 172,
+  "catalog_version" : 173,
   "games" : [
     {
       "id" : "test001",
@@ -1009,6 +1009,13 @@
       "id" : "6F044E7E-4C75-46C2-85EB-AD5029EF3D99",
       "name" : "哈迪斯",
       "share_url" : "https://pan.baidu.com/s/12FOdZVQO3lGUyW7coCyUFA?pwd=buh7",
+      "status" : "published"
+    },
+    {
+      "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/game-e8c62e5200-791431daa0c54dfa.png",
+      "id" : "9DA5E5D0-8B36-41B0-BFF4-919C33FD1557",
+      "name" : "明星3缺1",
+      "share_url" : "https://pan.baidu.com/s/1thn8oR4GquCcXVyS6QEeuw?pwd=jebj",
       "status" : "published"
     }
   ],
