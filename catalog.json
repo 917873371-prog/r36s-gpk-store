@@ -1,5 +1,5 @@
 {
-  "catalog_version" : 171,
+  "catalog_version" : 172,
   "games" : [
     {
       "id" : "test001",
@@ -1002,6 +1002,13 @@
       "id" : "F0546AC2-5AC0-4491-819C-F67A54A3942F",
       "name" : "热血传奇1.76R36S",
       "share_url" : "https://pan.baidu.com/s/1Z4_0q4fJAiUrNTUXDcX25w?pwd=jurb",
+      "status" : "published"
+    },
+    {
+      "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/game-205c411943-e022a87f96bea669.png",
+      "id" : "6F044E7E-4C75-46C2-85EB-AD5029EF3D99",
+      "name" : "哈迪斯",
+      "share_url" : "https://pan.baidu.com/s/12FOdZVQO3lGUyW7coCyUFA?pwd=buh7",
       "status" : "published"
     }
   ],
