@@ -1,5 +1,5 @@
 {
-  "catalog_version" : 169,
+  "catalog_version" : 170,
   "games" : [
     {
       "id" : "test001",
@@ -988,6 +988,13 @@
       "id" : "397D74A2-AD9D-4588-B557-FD3AEF0BFA01",
       "name" : "无主之地2",
       "share_url" : "https://pan.baidu.com/s/11penq_pw2Dg-LhHek8wzNA?pwd=xp7c",
+      "status" : "published"
+    },
+    {
+      "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/game-8991c10673-d627b9be46e7037b.png",
+      "id" : "9C945A12-378C-4707-B286-13471B8B10CB",
+      "name" : "鬼泣3特别版",
+      "share_url" : "https://pan.baidu.com/s/1gWSrinSH6u9KHnqJ8SSAMg?pwd=dfk2",
       "status" : "published"
     }
   ],
