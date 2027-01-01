@@ -1,5 +1,5 @@
 {
-  "catalog_version" : 173,
+  "catalog_version" : 174,
   "games" : [
     {
       "id" : "test001",
@@ -1016,6 +1016,13 @@
       "id" : "9DA5E5D0-8B36-41B0-BFF4-919C33FD1557",
       "name" : "明星3缺1",
       "share_url" : "https://pan.baidu.com/s/1thn8oR4GquCcXVyS6QEeuw?pwd=jebj",
+      "status" : "published"
+    },
+    {
+      "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/game-df9b5347ce-a7b6fdf7a9b938be.png",
+      "id" : "75E95935-7F4F-4A9B-9ED8-B97625E31574",
+      "name" : "蝙蝠侠：阿卡姆起源黑门",
+      "share_url" : "https://pan.baidu.com/s/1E5Y02fgRrnNEgpcJLiDldg?pwd=rxrm",
       "status" : "published"
     }
   ],
