@@ -1,5 +1,5 @@
 {
-  "catalog_version" : 175,
+  "catalog_version" : 176,
   "games" : [
     {
       "id" : "test001",
@@ -1030,6 +1030,13 @@
       "id" : "402A7088-5AB7-4EAB-B3A8-AC3B5755FFA2",
       "name" : "哈利波特与密室中文",
       "share_url" : "https://pan.baidu.com/s/1xcXy4axsUlYLMYUP4jeOHA?pwd=i7vf",
+      "status" : "published"
+    },
+    {
+      "cover" : "https://917873371-prog.github.io/r36s-gpk-store/covers/game-c31076f1a9-d93e9a26e99aa3cd.png",
+      "id" : "29C6DB3D-F719-4413-8DD2-C2F33C67B362",
+      "name" : "哈利波特与魔法石中文",
+      "share_url" : "https://pan.baidu.com/s/1s1nlio0kxy7VRlIkW1Xzyw?pwd=avhk",
       "status" : "published"
     }
   ],
